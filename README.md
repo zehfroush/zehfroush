@@ -10,13 +10,19 @@ That path left me with an unusual mix. I can sit with a client and find the real
 
 Today I lead digital marketing in consumer health. I also build the data tools my work needs, because the useful question is rarely "how many likes?" but "what should we do next, and why?"
 
-## Featured project
+## Featured projects
 
 ### [Influencer Radar](https://github.com/zehfroush/influencer-radar)
 
 An influencer intelligence panel for health and supplement brands. It ranks creators for each product and explains why, finds what is working now, and turns audience comments into content briefs.
 
 `PHP 8` · `MySQL / MariaDB` · `JavaScript` · `Persian text analysis` · `Data visualisation`
+
+### [Pharmacopoeia PDF-to-SQL Pipeline](https://github.com/zehfroush/pharmacopoeia-pdf-to-sql-pipeline)
+
+Turns the 420-page General Tests PDF of the Japanese Pharmacopoeia into 97 tests and 944 traceable sections in MariaDB. It repairs symbols that the PDF breaks, such as % and °C, and stops when a check fails instead of guessing.
+
+`Python` · `PDF parsing` · `MariaDB` · `Data quality`
 
 ## What I do
 
