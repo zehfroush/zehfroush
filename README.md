@@ -24,6 +24,12 @@ Turns the 420-page General Tests PDF of the Japanese Pharmacopoeia into 97 tests
 
 `Python` · `PDF parsing` · `MariaDB` · `Data quality`
 
+### [Routine Finder for WooCommerce](https://github.com/zehfroush/routine-finder)
+
+A free, open-source WordPress plugin. Shoppers answer a few questions, get a matching set of products, and add them all to the cart with a bundle discount.
+
+`PHP` · `WordPress` · `WooCommerce` · `JavaScript` · `UX design`
+
 ## What I do
 
 | Area | Experience |
